@@ -1,0 +1,41 @@
+.main-window-layout {
+    display: flex;
+    flex-direction: column;
+    height: 97vh;
+    background-size: cover;
+    width: 100%;
+}
+
+.main-window-layout2{
+    display: flex;
+    background-color: rgb(22, 23, 23);
+    align-items: center;
+}
+
+.main-window-layout2 img{
+    margin: 0 20px 0 20px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 80px;
+}
+
+.username {
+    background-color: rgb(22, 23, 23);
+    padding: 20px 0;
+}
+
+.messages-container {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    overflow: hidden;
+    background-image: url("../../images/wallpaper.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.messages-list {
+    flex: 1;
+    background: transparent;
+}
