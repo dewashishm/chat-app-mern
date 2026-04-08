@@ -1,0 +1,16 @@
+.main-container{
+  display: flex;
+  min-width: 800px;
+  width: 99%;
+  height: 97vh;
+  /* border: 1px solid; */
+  border-radius: 15px;
+  border-color: #747474;
+  margin: 10px;
+  background-color: rgba(22, 23, 23);
+}
+
+.breakline{
+  border-color: #747474;
+  opacity: 0.2;
+}
