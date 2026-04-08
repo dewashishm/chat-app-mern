@@ -31,7 +31,7 @@ function ChatWindow({ selectedChat}) {
 
                 <img className="" src={dp_icon} alt="" srcset="" />
                 <div className="username">{selectedChat.name}</div>
-            </div>
+            </div> 
 
             <div className="messages-container">
                 <div className="messages-list">
