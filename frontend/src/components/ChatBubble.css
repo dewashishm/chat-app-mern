@@ -1,0 +1,28 @@
+.message {
+    max-width: 60%;
+    padding: 10px 14px;
+    margin: 8px;
+    border-radius: 15px;
+    word-wrap: break-word;
+}
+
+.sent {
+    align-self: flex-end;
+    background-color: #a855f7;  /* purple */
+    color: white;
+    border-bottom-right-radius: 5px;
+}
+
+.received {
+    align-self: flex-start;
+    background-color: #2a2a2a;
+    color: white;
+    border-bottom-left-radius: 5px;
+}
+
+.messages-list {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    overflow-y: auto;
+}

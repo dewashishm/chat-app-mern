@@ -31,7 +31,11 @@ function ChatWindow({ selectedChat}) {
 
                 <img className="" src={dp_icon} alt="" srcset="" />
                 <div className="username">{selectedChat.name}</div>
+<<<<<<< HEAD
             </div> 
+=======
+            </div>
+>>>>>>> 9f268192daaacb32da22aab73a940b0d5b08303b
 
             <div className="messages-container">
                 <div className="messages-list">

@@ -36,6 +36,10 @@
 }
 
 .messages-list {
+<<<<<<< HEAD
     flex: 1; 
+=======
+    flex: 1;
+>>>>>>> 9f268192daaacb32da22aab73a940b0d5b08303b
     background: transparent;
 }

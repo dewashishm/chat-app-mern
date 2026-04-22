@@ -1,5 +1,0 @@
-import {io} from "socket.io-client";
-
-const socket = io("http://localhosst:5000");
-
-export default socket;
