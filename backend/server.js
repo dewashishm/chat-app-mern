@@ -3,9 +3,12 @@ const express = require("express");
 const mongoose = require("mongoose");
 const http = require("http");
 const {Server} = require("socket.io");
-
+const userRoutes = require("./routes/userRoutes");
+const authRoutes = require("./routes/authRoutes");
+const cors = require("cors");
 
 const PORT = 5000;
+
 const app = express();
 const server = http.createServer(app);
 
@@ -14,9 +17,18 @@ const io = new Server(server, {
 });
 
 socketHandler(io);
-// io.on("connection", (socket) => {
-//     console.log(`User Connected ${socket.id}`);
-// });
+
+app.use(cors({
+    origin: "http://localhost:5173", 
+    methods: ["GET", "POST"],
+    credentials: true
+}));
+app.use(express.json());
+app.use("/api", userRoutes);
+app.use("/api", authRoutes)
+
+console.log("userRoutes:", typeof userRoutes);
+console.log("authRoutes:", typeof authRoutes);
 
 mongoose.connect("mongodb://127.0.0.1:27017/chatApp")
   .then(() => console.log("MongoDB Connected"))

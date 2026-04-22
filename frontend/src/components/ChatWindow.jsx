@@ -8,8 +8,10 @@ function ChatWindow ({ selectedChat }) {
     useEffect(() => {
         if (!selectedChat) return;
 
-        socket.emit("join_room", selectedChat.id);
+        const roomId = [currentUser._id, selectedChat.id].sort().join("_");
+        socket.emit("join_room", roomId);
 
+        
         socket.on("receive_message", (data) => {
             if (data.room === selectedChat.id) {
                 setMessages((prev) => [...prev, data]);
