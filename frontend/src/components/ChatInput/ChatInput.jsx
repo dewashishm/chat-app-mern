@@ -9,15 +9,9 @@ function ChatInput({ room, message, setMessage }) {
         if (!message) return;
 
         socket.emit("send_message", {
-<<<<<<< HEAD
             room: roomId,
             message: message,
             sender: "user.username"
-=======
-            room,
-            message: message,
-            sender: "User1"
->>>>>>> 9f268192daaacb32da22aab73a940b0d5b08303b
         });
         
         setMessage("");

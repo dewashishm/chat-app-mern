@@ -28,14 +28,9 @@ function ChatWindow({ selectedChat}) {
     return (
         <div className="main-window-layout">
             <div className="main-window-layout2">
-
-                <img className="" src={dp_icon} alt="" srcset="" />
+                <img src={dp_icon} />
                 <div className="username">{selectedChat.name}</div>
-<<<<<<< HEAD
             </div> 
-=======
-            </div>
->>>>>>> 9f268192daaacb32da22aab73a940b0d5b08303b
 
             <div className="messages-container">
                 <div className="messages-list">
@@ -48,9 +43,7 @@ function ChatWindow({ selectedChat}) {
                 </div>
                 <ChatInput room={selectedChat.id} message={message} setMessage={setMessage} />
             </div>
-
-
-        </div>
+         </div>
     );
 }
 

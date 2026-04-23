@@ -1,41 +1,41 @@
-// const Message = require("../models/messageModel.js");
+const Message = require("../models/messageModel.js");
 
-// const socketHandler =(io) => {
-//     io.on("connection", (socket) => {
-//     console.log("User connected:", socket.id);
+const socketHandler =(io) => {
+    io.on("connection", (socket) => {
+    console.log("User connected:", socket.id);
     
-//         //Join Room
-//         socket.on("join_room", (room) => {
-//             socket.join(room);
-//             console.log(`User joined room: ${room}`);
-//         });
+        //Join Room
+        socket.on("join_room", (room) => {
+            socket.join(room);
+            console.log(`User joined room: ${room}`);
+        });
 
-//         //Send Message
+        //Send Message
         
-//         socket.on("send_message", async (data) => {
-//                 console.log("Message received from frontend:", data);
-//             // save to database
+        socket.on("send_message", async (data) => {
+                console.log("Message received from frontend:", data);
+            // save to database
             
-//             const {room,message,sender} = data;
+            const {room,message,sender} = data;
 
-//             const newMessage = new Message({
-//                 room,
-//                 sender,
-//                 message
-//             });
+            const newMessage = new Message({
+                room,
+                sender,
+                message
+            });
 
-//             await newMessage.save();
+            await newMessage.save();
 
-//             // send to users
-//             io.emit("receive_message", newMessage);
-//         });
+            // send to users
+            io.emit("receive_message", newMessage);
+        });
         
 
-//         socket.on("disconnect", () => {
-//             console.log("User disconnected:", socket.id);
+        socket.on("disconnect", () => {
+            console.log("User disconnected:", socket.id);
             
-//         });
-//     });
-// };
+        });
+    });
+};
 
-// module.exports = socketHandler;
+module.exports = socketHandler;
